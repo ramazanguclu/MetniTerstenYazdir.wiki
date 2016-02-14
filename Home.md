@@ -1,1 +1,1 @@
-![](https://drive.google.com/file/d/0B9kZu2fmW4EaSjMyWTU2WlhSYVk/view?usp=sharing)
+![](https://cloud.githubusercontent.com/assets/16321358/13034529/98fd2ff8-d340-11e5-8334-84f402bc0025.png)
